@@ -1,1 +1,1 @@
-This is a short description of our project through video!!
+Please watch this [Video Pitch](https://www.youtube.com/watch?v=OOXWA4_1wuU&feature=youtu.be) which is a short description of our project!!
