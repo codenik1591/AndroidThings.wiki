@@ -1,7 +1,7 @@
 Below are the chat proofs with the Pace University student, Amir!
 
-[Picture 1](https://drive.google.com/open?id=1C2ZToltUxGlBiQYy4zPDMzkxaA2S5K6r)
+![Pic1](https://github.com/codenik1591/AndroidThings/blob/Images/WhatsApp%20Image%202017-11-29%20at%208.30.52%20PM.jpeg)
 
-[Picture 2](https://drive.google.com/open?id=1tasGkMYtZQoUG1_9ArgSk1PK93NB0lek)
+![Pic2](https://github.com/codenik1591/AndroidThings/blob/Images/WhatsApp%20Image%202017-11-29%20at%208.30.51%20PM.jpeg)
 
-[Picture 3](https://drive.google.com/open?id=1f2kJE0C1u0paU9jIb5mh-JeNYRKtAoJH)
+![Pic3](https://github.com/codenik1591/AndroidThings/blob/Images/WhatsApp%20Image%202017-11-29%20at%208.30.50%20PM.jpeg)
