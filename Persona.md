@@ -1,1 +1,2 @@
-Click here to check [Persona File](https://drive.google.com/open?id=1NuE133mOGl2KFxdU_gDkINPVZyhUoXN0)
+The following is the Persona file
+[Persona File](https://github.com/codenik1591/AndroidThings/blob/Images/Persona.pdf)
